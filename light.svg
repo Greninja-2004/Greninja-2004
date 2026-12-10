@@ -1,0 +1,316 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-label="Anurag Karmakar (Greninja-2004) - AI &amp; ML Engineer, Full-Stack Developer, and C++ Systems Builder. Featured projects: Investment-Researcher, ContentAlchemy, Signal-Clone, Billing-System.">
+  <defs>
+    <style>
+      text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+    </style>
+
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF6FF"/>
+    </linearGradient>
+
+    <linearGradient id="accentBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB">
+        <animate attributeName="stop-color" values="#2563EB;#06B6D4;#10B981;#2563EB" dur="14s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#06B6D4">
+        <animate attributeName="stop-color" values="#06B6D4;#10B981;#2563EB;#06B6D4" dur="14s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#10B981">
+        <animate attributeName="stop-color" values="#10B981;#2563EB;#06B6D4;#10B981" dur="14s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="asciiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="55%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="orbA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="gridPat" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="0.75"/>
+    </pattern>
+
+    <filter id="softShadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+
+    <clipPath id="frameClip">
+      <rect x="12" y="12" width="1156" height="586" rx="22"/>
+    </clipPath>
+
+    <clipPath id="matrixClip">
+      <rect x="48" y="118" width="380" height="278" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Canvas Frame -->
+  <g filter="url(#softShadow)">
+    <rect x="12" y="12" width="1156" height="586" rx="22" fill="url(#bgGrad)"/>
+  </g>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Subtle Grid & Ambient Orbs -->
+    <rect x="12" y="12" width="1156" height="586" fill="url(#gridPat)"/>
+
+    <circle cx="240" cy="180" r="260" fill="url(#orbA)">
+      <animate attributeName="cx" values="240;280;240" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="180;220;180" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="930" cy="430" r="300" fill="url(#orbB)">
+      <animate attributeName="cx" values="930;880;930" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="430;390;430" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="620" cy="120" r="220" fill="url(#orbC)">
+      <animate attributeName="cx" values="620;670;620" dur="22s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Subtle Floating Particles -->
+    <circle cx="145" cy="96" r="1.6" fill="#06B6D4" opacity="0.45">
+      <animate attributeName="cy" values="96;84;96" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1052" cy="138" r="1.8" fill="#2563EB" opacity="0.45">
+      <animate attributeName="cy" values="138;152;138" dur="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="445" cy="540" r="1.5" fill="#10B981" opacity="0.45">
+      <animate attributeName="cy" values="540;526;540" dur="6.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Terminal Top Chrome Bar -->
+    <rect x="12" y="12" width="1156" height="48" fill="#F1F5F9" fill-opacity="0.72"/>
+    <line x1="12" y1="60" x2="1168" y2="60" stroke="#CBD5E1" stroke-opacity="0.95" stroke-width="1"/>
+
+    <circle cx="38" cy="36" r="5.5" fill="#EF4444"/>
+    <circle cx="58" cy="36" r="5.5" fill="#F59E0B"/>
+    <circle cx="78" cy="36" r="5.5" fill="#10B981"/>
+
+    <text x="102" y="40" font-size="12.5" font-weight="600" fill="#334155">greninja-2004@github:~</text>
+
+    <!-- Decorative Nav Items -->
+    <text x="572" y="40" font-size="11.5" fill="#475569">Overview</text>
+    <text x="656" y="40" font-size="11.5" fill="#475569">Projects</text>
+    <text x="738" y="40" font-size="11.5" fill="#475569">Stack</text>
+    <text x="802" y="40" font-size="11.5" fill="#475569">Contact</text>
+
+    <!-- Online Status Pill -->
+    <rect x="1044" y="23" width="102" height="26" rx="13" fill="#ECFDF5" fill-opacity="0.85" stroke="#10B981" stroke-opacity="0.6" stroke-width="1"/>
+    <circle cx="1062" cy="36" r="3.5" fill="#047857">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1073" y="40" font-size="11" font-weight="700" fill="#047857">ONLINE</text>
+
+    <!-- LEFT PANEL: VISUAL.MAP / IDENTITY -->
+    <g>
+      <rect x="28" y="76" width="420" height="506" rx="16" fill="#FFFFFF" fill-opacity="0.76" stroke="url(#accentBorder)" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="48" y="102" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#0284C7">VISUAL.MAP</text>
+      <text x="428" y="102" text-anchor="end" font-size="10.5" letter-spacing="1" fill="#475569">ASCII // MATRIX</text>
+
+      <!-- Centered Matrix Card -->
+      <rect x="48" y="118" width="380" height="278" rx="12" fill="#F8FAFC" fill-opacity="0.90" stroke="#CBD5E1" stroke-opacity="0.95" stroke-width="1"/>
+
+      <g clip-path="url(#matrixClip)" font-size="11.5" font-weight="600">
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="7s" repeatCount="indefinite"/>
+      <text x="238" y="148.0" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">  .·:+*##*+:·.          .·:+*##*+:·.  <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.15;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="162.5" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1"> ·+#MMMMMMMM#+·        ·+#MMMMMMMM#+· <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.19;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="177.0" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">.*MMN+:..:+NMM*.      .*MMN+:..:+NMM*.<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.23;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="191.5" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">+MMh`      `hMM+      +MMh`  .+hMM+`  <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.27;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="206.0" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">mMN.   ::   .NMm      mMN.  +NMm/`    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.31;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="220.5" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">MMh   +MM+   hMM      MMh`:dMN+`      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.35;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="235.0" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">MMh  `mMMm`  hMM      MMNmMMh`        <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.39;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="249.5" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">MMh  +MMMM+  hMM      MMMMMh.         <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.43;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="264.0" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">MMh .NM++MN. hMM      MMN+hMN+`       <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.47;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="278.5" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">MMh +MM++MM+ hMM      MMh  `sMMh:     <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.51;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="293.0" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">MMh`mMMMMMMm`hMM      MMh    :hMMh:   <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.55;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="307.5" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">mMN+MMs::sMM+NMm      mMN.     +NMNs` <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.59;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="322.0" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">+MMNMy`  `yMNMM+      +MMh`     `sMMm:<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.63;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="336.5" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">.*MMm`    `mMM*.      .*MMm`      `hMM<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.67;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="351.0" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1"> ·+#+      +#+·        ·+#+        +#+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.71;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+      <text x="238" y="365.5" text-anchor="middle" xml:space="preserve" fill="url(#asciiGrad)" opacity="1">  .·:      :·.          .·:        :·.<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.75;1" dur="0.95s" begin="0s" fill="freeze"/></text>
+        </g>
+        <!-- Subtle Scanline Sweep -->
+        <rect x="48" y="118" width="380" height="28" fill="url(#scanGrad)">
+          <animate attributeName="y" values="90;396;90" dur="6.5s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <!-- Left Identity Text (Centered) -->
+      <text x="238" y="426" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="1.8" fill="#2563EB">[ ENGINEERING PROFILE ]</text>
+      <text x="238" y="456" text-anchor="middle" font-size="17" font-weight="700" fill="#0F172A">AI · Full-Stack · Systems</text>
+      <text x="238" y="482" text-anchor="middle" font-size="12" fill="#475569">PyTorch · Next.js · FastAPI · C++17</text>
+
+      <!-- Command Prompt Pill -->
+      <rect x="58" y="506" width="360" height="44" rx="10" fill="#F8FAFC" fill-opacity="0.90" stroke="#CBD5E1" stroke-opacity="0.95" stroke-width="1"/>
+      <text x="76" y="533" font-size="12.5" xml:space="preserve"><tspan fill="#10B981">~/greninja-2004</tspan><tspan fill="#0F172A"> $ build --ship</tspan></text>
+      <rect x="309" y="521" width="8" height="15" rx="1.5" fill="#06B6D4">
+        <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- RIGHT PANEL: SYSTEM.INFO -->
+    <g>
+      <rect x="468" y="76" width="684" height="506" rx="16" fill="#FFFFFF" fill-opacity="0.76" stroke="url(#accentBorder)" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="492" y="102" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#0284C7">SYSTEM.INFO</text>
+      <text x="1128" y="102" text-anchor="end" font-size="11.5" fill="#475569">anurag@github:~$ ./profile.sh</text>
+      <line x1="492" y1="116" x2="1128" y2="116" stroke="#CBD5E1" stroke-opacity="0.55" stroke-width="1"/>
+
+      <!-- Name & Rotating Role -->
+      <text x="492" y="154" font-size="29" font-weight="800" fill="#0F172A" opacity="1">Anurag Karmakar<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.30;1" dur="0.65s" begin="0s" fill="freeze"/></text>
+      <text x="492" y="182" font-size="14" font-weight="600" fill="#475569">&gt; role:</text>
+      <text x="562" y="182" font-size="14.5" font-weight="600" fill="#06B6D4" opacity="1">AI &amp; ML Engineer<animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;0.28;0.33;0.61;0.66;0.94;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="562" y="182" font-size="14.5" font-weight="600" fill="#06B6D4" opacity="0">Full-Stack Developer<animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.28;0.33;0.61;0.66;0.94;1" dur="12s" repeatCount="indefinite"/></text>
+      <text x="562" y="182" font-size="14.5" font-weight="600" fill="#06B6D4" opacity="0">C++ &amp; Systems Builder<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.28;0.33;0.61;0.66;0.94;1" dur="12s" repeatCount="indefinite"/></text>
+
+      <!-- Balanced Key-Value Info Grid -->
+      <g font-size="12" opacity="1">
+        <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.45;1" dur="0.80s" begin="0s" fill="freeze"/>
+        <text x="582" y="218" text-anchor="end" font-weight="700" fill="#0284C7">HANDLE</text>
+        <text x="602" y="218" fill="#0F172A">@Greninja-2004</text>
+
+        <text x="582" y="242" text-anchor="end" font-weight="700" fill="#0284C7">FOCUS</text>
+        <text x="602" y="242" fill="#0F172A">AI / ML · Full-Stack Web · Distributed Data · C++</text>
+
+        <text x="582" y="266" text-anchor="end" font-weight="700" fill="#0284C7">CERTS</text>
+        <text x="602" y="266" fill="#0F172A">Cloud Computing (NPTEL)</text>
+
+        <text x="582" y="290" text-anchor="end" font-weight="700" fill="#0284C7">EMAIL</text>
+        <text x="602" y="290" fill="#0F172A">anuragkarmakar2004@gmail.com</text>
+      </g>
+
+      <!-- Core Stack Pills -->
+      <text x="492" y="324" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#475569">CORE STACK</text>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.45;1" dur="0.85s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-1.5; 0,0" dur="4.2s" begin="1s" repeatCount="indefinite"/>
+      <rect x="492" y="338" width="118" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-opacity="0.95" stroke-width="1"/>
+      <circle cx="507" cy="351" r="3.5" fill="#38BDF8"/>
+      <text x="517" y="355" font-size="11.5" font-weight="600" fill="#0F172A">Python</text>
+    </g>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.48;1" dur="0.90s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-1.5; 0,0" dur="4.8s" begin="1s" repeatCount="indefinite"/>
+      <rect x="621" y="338" width="118" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-opacity="0.95" stroke-width="1"/>
+      <circle cx="636" cy="351" r="3.5" fill="#3B82F6"/>
+      <text x="646" y="355" font-size="11.5" font-weight="600" fill="#0F172A">TypeScript</text>
+    </g>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.51;1" dur="0.95s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-1.5; 0,0" dur="5.4s" begin="1s" repeatCount="indefinite"/>
+      <rect x="750" y="338" width="118" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-opacity="0.95" stroke-width="1"/>
+      <circle cx="765" cy="351" r="3.5" fill="#A78BFA"/>
+      <text x="775" y="355" font-size="11.5" font-weight="600" fill="#0F172A">C++17</text>
+    </g>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.54;1" dur="1.00s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-1.5; 0,0" dur="4.2s" begin="1s" repeatCount="indefinite"/>
+      <rect x="879" y="338" width="118" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-opacity="0.95" stroke-width="1"/>
+      <circle cx="894" cy="351" r="3.5" fill="#F97316"/>
+      <text x="904" y="355" font-size="11.5" font-weight="600" fill="#0F172A">PyTorch</text>
+    </g>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.57;1" dur="1.05s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-1.5; 0,0" dur="4.8s" begin="1s" repeatCount="indefinite"/>
+      <rect x="1008" y="338" width="118" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-opacity="0.95" stroke-width="1"/>
+      <circle cx="1023" cy="351" r="3.5" fill="#10B981"/>
+      <text x="1033" y="355" font-size="11.5" font-weight="600" fill="#0F172A">PySpark</text>
+    </g>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.60;1" dur="1.10s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-1.5; 0,0" dur="4.2s" begin="1s" repeatCount="indefinite"/>
+      <rect x="492" y="372" width="118" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-opacity="0.95" stroke-width="1"/>
+      <circle cx="507" cy="385" r="3.5" fill="#22D3EE"/>
+      <text x="517" y="389" font-size="11.5" font-weight="600" fill="#0F172A">Next.js</text>
+    </g>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.63;1" dur="1.15s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-1.5; 0,0" dur="4.8s" begin="1s" repeatCount="indefinite"/>
+      <rect x="621" y="372" width="118" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-opacity="0.95" stroke-width="1"/>
+      <circle cx="636" cy="385" r="3.5" fill="#10B981"/>
+      <text x="646" y="389" font-size="11.5" font-weight="600" fill="#0F172A">FastAPI</text>
+    </g>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.66;1" dur="1.20s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-1.5; 0,0" dur="5.4s" begin="1s" repeatCount="indefinite"/>
+      <rect x="750" y="372" width="118" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-opacity="0.95" stroke-width="1"/>
+      <circle cx="765" cy="385" r="3.5" fill="#06B6D4"/>
+      <text x="775" y="389" font-size="11.5" font-weight="600" fill="#0F172A">Tailwind</text>
+    </g>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.69;1" dur="1.25s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-1.5; 0,0" dur="4.2s" begin="1s" repeatCount="indefinite"/>
+      <rect x="879" y="372" width="118" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-opacity="0.95" stroke-width="1"/>
+      <circle cx="894" cy="385" r="3.5" fill="#6366F1"/>
+      <text x="904" y="389" font-size="11.5" font-weight="600" fill="#0F172A">SQLite</text>
+    </g>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.72;1" dur="1.30s" begin="0s" fill="freeze"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-1.5; 0,0" dur="4.8s" begin="1s" repeatCount="indefinite"/>
+      <rect x="1008" y="372" width="118" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-opacity="0.95" stroke-width="1"/>
+      <circle cx="1023" cy="385" r="3.5" fill="#0EA5E9"/>
+      <text x="1033" y="389" font-size="11.5" font-weight="600" fill="#0F172A">Docker</text>
+    </g>
+
+      <!-- Selected Projects -->
+      <text x="492" y="422" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#475569">SELECTED PROJECTS</text>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.62;1" dur="1.05s" begin="0s" fill="freeze"/>
+      <rect x="492" y="434" width="636" height="24" rx="7" fill="#F8FAFC" fill-opacity="0.90" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="507" cy="446" r="3.2" fill="#7C3AED"/>
+      <text x="518" y="450" font-size="11.5" font-weight="700" fill="#0F172A">Investment-Researcher</text>
+      <text x="706" y="450" font-size="11" fill="#475569">PyTorch Two-Tower stock research agent (MPS)</text>
+    </g>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.66;1" dur="1.13s" begin="0s" fill="freeze"/>
+      <rect x="492" y="464" width="636" height="24" rx="7" fill="#F8FAFC" fill-opacity="0.90" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="507" cy="476" r="3.2" fill="#22D3EE"/>
+      <text x="518" y="480" font-size="11.5" font-weight="700" fill="#0F172A">ContentAlchemy</text>
+      <text x="706" y="480" font-size="11" fill="#475569">Next.js 15 + FastAPI + Gemini content engine</text>
+    </g>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.70;1" dur="1.21s" begin="0s" fill="freeze"/>
+      <rect x="492" y="494" width="636" height="24" rx="7" fill="#F8FAFC" fill-opacity="0.90" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="507" cy="506" r="3.2" fill="#10B981"/>
+      <text x="518" y="510" font-size="11.5" font-weight="700" fill="#0F172A">Signal-Clone</text>
+      <text x="706" y="510" font-size="11" fill="#475569">Real-time WebSockets chat (Next.js + FastAPI)</text>
+    </g>
+    <g opacity="1">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.74;1" dur="1.29s" begin="0s" fill="freeze"/>
+      <rect x="492" y="524" width="636" height="24" rx="7" fill="#F8FAFC" fill-opacity="0.90" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="507" cy="536" r="3.2" fill="#3B82F6"/>
+      <text x="518" y="540" font-size="11.5" font-weight="700" fill="#0F172A">Billing-System</text>
+      <text x="706" y="540" font-size="11" fill="#475569">C++17 &amp; TypeScript modular invoicing system</text>
+    </g>
+
+      <!-- Links Footer -->
+      <line x1="492" y1="554" x2="1128" y2="554" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="492" y="571" font-size="11" fill="#475569">github.com/Greninja-2004   ·   anuragkarmakar2004@gmail.com</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Gradient Border -->
+  <rect x="12" y="12" width="1156" height="586" rx="22" fill="none" stroke="url(#accentBorder)" stroke-opacity="0.55" stroke-width="1.5"/>
+</svg>
