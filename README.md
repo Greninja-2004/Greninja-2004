@@ -41,6 +41,18 @@ I'm **Anurag Karmakar** (`@Greninja-2004`), building across **AI/ML**, **full-st
 
 ---
 
+## GitHub Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Greninja-2004/Greninja-2004/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Greninja-2004/Greninja-2004/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Greninja-2004/Greninja-2004/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
+</div>
+
+---
+
 ## Connect
 
 - **GitHub:** [github.com/Greninja-2004](https://github.com/Greninja-2004)
